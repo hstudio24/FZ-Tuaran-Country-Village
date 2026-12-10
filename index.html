@@ -1,7 +1,7 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#FAF6F0">
@@ -556,6 +556,7 @@ footer a{color:#E7AD91}
 </head>
 
 <body>
+<div id="demo-banner" style="position:sticky;top:0;z-index:9999;background:#fff3cd;color:#664d03;padding:10px 16px;text-align:center;font:600 14px/1.4 system-ui,sans-serif;border-bottom:1px solid #ffda6a;">DEMO ONLY: design preview, not the official website. No payments are accepted here.</div>
 
 <div class="sample-banner" data-i18n="sample">SAMPLE DESIGN · UNOFFICIAL DEMO</div>
 
@@ -848,7 +849,7 @@ footer a{color:#E7AD91}
      <div class="label" data-i18n="accountName">ACCOUNT NAME</div>
      <div class="account" id="accountNameDisplay">Sabandar Leisure Rides & Chalets</div>
      <div class="label" data-i18n="accountNumber">ACCOUNT NUMBER</div>
-     <div class="account" id="accountNumberDisplay">0000 0000 0000</div>
+     <div class="account" id="accountNumberDisplay">[Demo account number]</div>
      <button class="copy-btn" onclick="copyAccount()" data-i18n="copyAccount">Copy Account Number</button>
      <div class="qr-placeholder" aria-label="Illustrative QR placeholder"><span>DEMO</span></div>
      <div class="small" style="color:#E2E9E4" data-i18n="qrNote">Illustrative QR placeholder. No real payment can be made.</div>
@@ -916,7 +917,7 @@ const CONFIG = {
   DEPOSIT: 100,
   BOOKING_MODE: 'INSTANT_100',
   ACCOUNT_NAME: 'Sabandar Leisure Rides & Chalets',
-  ACCOUNT_NUMBER: '0000 0000 0000',
+  ACCOUNT_NUMBER: '[Demo account number]',
   HALAL_CLAIM: true,
   MAPS_QUERY: 'Kampung Sabandar, 89200 Tuaran, Sabah',
   STORAGE_VOUCHER: 'sabandar_saved_voucher',
@@ -1527,7 +1528,7 @@ function renderDrawer(){
  $('backAction').style.display=currentStep===2?'block':'none';
  $('drawerAction').textContent=currentStep===1?t('continuePayment'):t('generateVoucher');
  if(!T[language].generateVoucher){
-  $('drawerAction').textContent=currentStep===1?t('continuePayment'):'Generate Official Booking Voucher';
+  $('drawerAction').textContent=currentStep===1?t('continuePayment'):'Generate Demo Booking Voucher';
  }
  $('drawerAction').disabled=currentStep===2&&CONFIG.BOOKING_MODE==='INSTANT_100'&&!uploadedFile;
  $('uploadError').style.display='none';
